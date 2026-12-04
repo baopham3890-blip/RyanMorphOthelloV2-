@@ -18,5 +18,5 @@ find_library(log-lib log)
 
 target_link_libraries(ryanmorph_engine
     ${log-lib}
-    pthread
+    
 )
